@@ -1,0 +1,15 @@
+{
+    "Version": "1.2",
+    "Data": {
+        "Source": "e:\\ue5assign\\myproject2\\intermediate\\build\\win64\\unrealeditor\\inc\\myproject2\\uht\\myactor.gen.cpp",
+        "ProvidedModule": "",
+        "PCH": "e:\\ue5assign\\myproject2\\intermediate\\build\\win64\\x64\\myproject2editor\\development\\unrealed\\sharedpch.unrealed.project.valapi.cpp20.h.pch",
+        "Includes": [
+            "e:\\ue5assign\\myproject2\\intermediate\\build\\win64\\x64\\unrealeditor\\development\\myproject2\\definitions.myproject2.h",
+            "e:\\ue5assign\\myproject2\\source\\myproject2\\myactor.h",
+            "e:\\ue5assign\\myproject2\\intermediate\\build\\win64\\unrealeditor\\inc\\myproject2\\uht\\myactor.generated.h"
+        ],
+        "ImportedModules": [],
+        "ImportedHeaderUnits": []
+    }
+}
